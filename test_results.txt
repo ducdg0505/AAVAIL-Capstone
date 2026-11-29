@@ -1,0 +1,14 @@
+test_all_api (test_all.Tests.test_all_api) ... ok
+test_comparison (test_all.Tests.test_comparison) ... ok
+test_country_api (test_all.Tests.test_country_api) ... ok
+test_ingestion (test_all.Tests.test_ingestion) ... ok
+test_invalid_country (test_all.Tests.test_invalid_country) ... ok
+test_invalid_date (test_all.Tests.test_invalid_date) ... ok
+test_logging (test_all.Tests.test_logging) ... ok
+test_model (test_all.Tests.test_model) ... ok
+test_monitor_api (test_all.Tests.test_monitor_api) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.786s
+
+OK
